@@ -1,0 +1,13 @@
+{
+  "name": "咕嘎英语 · 考研英语学习工具",
+  "short_name": "咕嘎英语",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f9f5",
+  "theme_color": "#1c6b55",
+  "description": "每日 100 词、5 个长难句和 1 个作文满分句。",
+  "icons": [
+    {"src":"assets/guga-icon.png","sizes":"1024x1024","type":"image/png"},
+    {"src":"assets/guga-icon.ico","sizes":"256x256","type":"image/x-icon"}
+  ]
+}

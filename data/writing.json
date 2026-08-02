@@ -1,0 +1,3206 @@
+{
+  "count": 200,
+  "days": 200,
+  "writing": [
+    {
+      "id": "writing-0001",
+      "day": 1,
+      "topic": "environmental protection",
+      "sentence": "It is high time that we took concerted action to make environmental protection a lasting priority.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0002",
+      "day": 2,
+      "topic": "environmental protection",
+      "sentence": "Only through sustained effort can we transform concern about environmental protection into meaningful progress.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0003",
+      "day": 3,
+      "topic": "environmental protection",
+      "sentence": "There is no denying that environmental protection has become a defining issue of our time.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0004",
+      "day": 4,
+      "topic": "environmental protection",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of environmental protection.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0005",
+      "day": 5,
+      "topic": "environmental protection",
+      "sentence": "A society that values environmental protection is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0006",
+      "day": 6,
+      "topic": "environmental protection",
+      "sentence": "It is through the balanced pursuit of environmental protection that individuals and communities can grow together.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0007",
+      "day": 7,
+      "topic": "environmental protection",
+      "sentence": "The importance of environmental protection lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0008",
+      "day": 8,
+      "topic": "environmental protection",
+      "sentence": "If we are to make genuine progress in environmental protection, we must be willing to rethink familiar habits.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0009",
+      "day": 9,
+      "topic": "environmental protection",
+      "sentence": "The more attention we devote to environmental protection, the better prepared we become for the future.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0010",
+      "day": 10,
+      "topic": "environmental protection",
+      "sentence": "Far from being an abstract ideal, environmental protection is reflected in the choices we make every day.",
+      "translation": "只有重视environmental protection，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to environmental protection.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0011",
+      "day": 11,
+      "topic": "equal access to education",
+      "sentence": "It is high time that we took concerted action to make equal access to education a lasting priority.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0012",
+      "day": 12,
+      "topic": "equal access to education",
+      "sentence": "Only through sustained effort can we transform concern about equal access to education into meaningful progress.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0013",
+      "day": 13,
+      "topic": "equal access to education",
+      "sentence": "There is no denying that equal access to education has become a defining issue of our time.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0014",
+      "day": 14,
+      "topic": "equal access to education",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of equal access to education.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0015",
+      "day": 15,
+      "topic": "equal access to education",
+      "sentence": "A society that values equal access to education is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0016",
+      "day": 16,
+      "topic": "equal access to education",
+      "sentence": "It is through the balanced pursuit of equal access to education that individuals and communities can grow together.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0017",
+      "day": 17,
+      "topic": "equal access to education",
+      "sentence": "The importance of equal access to education lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0018",
+      "day": 18,
+      "topic": "equal access to education",
+      "sentence": "If we are to make genuine progress in equal access to education, we must be willing to rethink familiar habits.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0019",
+      "day": 19,
+      "topic": "equal access to education",
+      "sentence": "The more attention we devote to equal access to education, the better prepared we become for the future.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0020",
+      "day": 20,
+      "topic": "equal access to education",
+      "sentence": "Far from being an abstract ideal, equal access to education is reflected in the choices we make every day.",
+      "translation": "只有重视equal access to education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to equal access to education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0021",
+      "day": 21,
+      "topic": "responsible use of technology",
+      "sentence": "It is high time that we took concerted action to make responsible use of technology a lasting priority.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0022",
+      "day": 22,
+      "topic": "responsible use of technology",
+      "sentence": "Only through sustained effort can we transform concern about responsible use of technology into meaningful progress.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0023",
+      "day": 23,
+      "topic": "responsible use of technology",
+      "sentence": "There is no denying that responsible use of technology has become a defining issue of our time.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0024",
+      "day": 24,
+      "topic": "responsible use of technology",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of responsible use of technology.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0025",
+      "day": 25,
+      "topic": "responsible use of technology",
+      "sentence": "A society that values responsible use of technology is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0026",
+      "day": 26,
+      "topic": "responsible use of technology",
+      "sentence": "It is through the balanced pursuit of responsible use of technology that individuals and communities can grow together.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0027",
+      "day": 27,
+      "topic": "responsible use of technology",
+      "sentence": "The importance of responsible use of technology lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0028",
+      "day": 28,
+      "topic": "responsible use of technology",
+      "sentence": "If we are to make genuine progress in responsible use of technology, we must be willing to rethink familiar habits.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0029",
+      "day": 29,
+      "topic": "responsible use of technology",
+      "sentence": "The more attention we devote to responsible use of technology, the better prepared we become for the future.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0030",
+      "day": 30,
+      "topic": "responsible use of technology",
+      "sentence": "Far from being an abstract ideal, responsible use of technology is reflected in the choices we make every day.",
+      "translation": "只有重视responsible use of technology，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to responsible use of technology.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0031",
+      "day": 31,
+      "topic": "public health",
+      "sentence": "It is high time that we took concerted action to make public health a lasting priority.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0032",
+      "day": 32,
+      "topic": "public health",
+      "sentence": "Only through sustained effort can we transform concern about public health into meaningful progress.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0033",
+      "day": 33,
+      "topic": "public health",
+      "sentence": "There is no denying that public health has become a defining issue of our time.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0034",
+      "day": 34,
+      "topic": "public health",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of public health.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0035",
+      "day": 35,
+      "topic": "public health",
+      "sentence": "A society that values public health is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0036",
+      "day": 36,
+      "topic": "public health",
+      "sentence": "It is through the balanced pursuit of public health that individuals and communities can grow together.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0037",
+      "day": 37,
+      "topic": "public health",
+      "sentence": "The importance of public health lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0038",
+      "day": 38,
+      "topic": "public health",
+      "sentence": "If we are to make genuine progress in public health, we must be willing to rethink familiar habits.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0039",
+      "day": 39,
+      "topic": "public health",
+      "sentence": "The more attention we devote to public health, the better prepared we become for the future.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0040",
+      "day": 40,
+      "topic": "public health",
+      "sentence": "Far from being an abstract ideal, public health is reflected in the choices we make every day.",
+      "translation": "只有重视public health，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public health.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0041",
+      "day": 41,
+      "topic": "cultural confidence",
+      "sentence": "It is high time that we took concerted action to make cultural confidence a lasting priority.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0042",
+      "day": 42,
+      "topic": "cultural confidence",
+      "sentence": "Only through sustained effort can we transform concern about cultural confidence into meaningful progress.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0043",
+      "day": 43,
+      "topic": "cultural confidence",
+      "sentence": "There is no denying that cultural confidence has become a defining issue of our time.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0044",
+      "day": 44,
+      "topic": "cultural confidence",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of cultural confidence.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0045",
+      "day": 45,
+      "topic": "cultural confidence",
+      "sentence": "A society that values cultural confidence is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0046",
+      "day": 46,
+      "topic": "cultural confidence",
+      "sentence": "It is through the balanced pursuit of cultural confidence that individuals and communities can grow together.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0047",
+      "day": 47,
+      "topic": "cultural confidence",
+      "sentence": "The importance of cultural confidence lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0048",
+      "day": 48,
+      "topic": "cultural confidence",
+      "sentence": "If we are to make genuine progress in cultural confidence, we must be willing to rethink familiar habits.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0049",
+      "day": 49,
+      "topic": "cultural confidence",
+      "sentence": "The more attention we devote to cultural confidence, the better prepared we become for the future.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0050",
+      "day": 50,
+      "topic": "cultural confidence",
+      "sentence": "Far from being an abstract ideal, cultural confidence is reflected in the choices we make every day.",
+      "translation": "只有重视cultural confidence，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to cultural confidence.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0051",
+      "day": 51,
+      "topic": "community service",
+      "sentence": "It is high time that we took concerted action to make community service a lasting priority.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0052",
+      "day": 52,
+      "topic": "community service",
+      "sentence": "Only through sustained effort can we transform concern about community service into meaningful progress.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0053",
+      "day": 53,
+      "topic": "community service",
+      "sentence": "There is no denying that community service has become a defining issue of our time.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0054",
+      "day": 54,
+      "topic": "community service",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of community service.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0055",
+      "day": 55,
+      "topic": "community service",
+      "sentence": "A society that values community service is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0056",
+      "day": 56,
+      "topic": "community service",
+      "sentence": "It is through the balanced pursuit of community service that individuals and communities can grow together.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0057",
+      "day": 57,
+      "topic": "community service",
+      "sentence": "The importance of community service lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0058",
+      "day": 58,
+      "topic": "community service",
+      "sentence": "If we are to make genuine progress in community service, we must be willing to rethink familiar habits.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0059",
+      "day": 59,
+      "topic": "community service",
+      "sentence": "The more attention we devote to community service, the better prepared we become for the future.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0060",
+      "day": 60,
+      "topic": "community service",
+      "sentence": "Far from being an abstract ideal, community service is reflected in the choices we make every day.",
+      "translation": "只有重视community service，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to community service.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0061",
+      "day": 61,
+      "topic": "scientific innovation",
+      "sentence": "It is high time that we took concerted action to make scientific innovation a lasting priority.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0062",
+      "day": 62,
+      "topic": "scientific innovation",
+      "sentence": "Only through sustained effort can we transform concern about scientific innovation into meaningful progress.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0063",
+      "day": 63,
+      "topic": "scientific innovation",
+      "sentence": "There is no denying that scientific innovation has become a defining issue of our time.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0064",
+      "day": 64,
+      "topic": "scientific innovation",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of scientific innovation.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0065",
+      "day": 65,
+      "topic": "scientific innovation",
+      "sentence": "A society that values scientific innovation is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0066",
+      "day": 66,
+      "topic": "scientific innovation",
+      "sentence": "It is through the balanced pursuit of scientific innovation that individuals and communities can grow together.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0067",
+      "day": 67,
+      "topic": "scientific innovation",
+      "sentence": "The importance of scientific innovation lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0068",
+      "day": 68,
+      "topic": "scientific innovation",
+      "sentence": "If we are to make genuine progress in scientific innovation, we must be willing to rethink familiar habits.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0069",
+      "day": 69,
+      "topic": "scientific innovation",
+      "sentence": "The more attention we devote to scientific innovation, the better prepared we become for the future.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0070",
+      "day": 70,
+      "topic": "scientific innovation",
+      "sentence": "Far from being an abstract ideal, scientific innovation is reflected in the choices we make every day.",
+      "translation": "只有重视scientific innovation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to scientific innovation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0071",
+      "day": 71,
+      "topic": "career development",
+      "sentence": "It is high time that we took concerted action to make career development a lasting priority.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0072",
+      "day": 72,
+      "topic": "career development",
+      "sentence": "Only through sustained effort can we transform concern about career development into meaningful progress.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0073",
+      "day": 73,
+      "topic": "career development",
+      "sentence": "There is no denying that career development has become a defining issue of our time.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0074",
+      "day": 74,
+      "topic": "career development",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of career development.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0075",
+      "day": 75,
+      "topic": "career development",
+      "sentence": "A society that values career development is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0076",
+      "day": 76,
+      "topic": "career development",
+      "sentence": "It is through the balanced pursuit of career development that individuals and communities can grow together.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0077",
+      "day": 77,
+      "topic": "career development",
+      "sentence": "The importance of career development lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0078",
+      "day": 78,
+      "topic": "career development",
+      "sentence": "If we are to make genuine progress in career development, we must be willing to rethink familiar habits.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0079",
+      "day": 79,
+      "topic": "career development",
+      "sentence": "The more attention we devote to career development, the better prepared we become for the future.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0080",
+      "day": 80,
+      "topic": "career development",
+      "sentence": "Far from being an abstract ideal, career development is reflected in the choices we make every day.",
+      "translation": "只有重视career development，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to career development.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0081",
+      "day": 81,
+      "topic": "social fairness",
+      "sentence": "It is high time that we took concerted action to make social fairness a lasting priority.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0082",
+      "day": 82,
+      "topic": "social fairness",
+      "sentence": "Only through sustained effort can we transform concern about social fairness into meaningful progress.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0083",
+      "day": 83,
+      "topic": "social fairness",
+      "sentence": "There is no denying that social fairness has become a defining issue of our time.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0084",
+      "day": 84,
+      "topic": "social fairness",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of social fairness.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0085",
+      "day": 85,
+      "topic": "social fairness",
+      "sentence": "A society that values social fairness is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0086",
+      "day": 86,
+      "topic": "social fairness",
+      "sentence": "It is through the balanced pursuit of social fairness that individuals and communities can grow together.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0087",
+      "day": 87,
+      "topic": "social fairness",
+      "sentence": "The importance of social fairness lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0088",
+      "day": 88,
+      "topic": "social fairness",
+      "sentence": "If we are to make genuine progress in social fairness, we must be willing to rethink familiar habits.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0089",
+      "day": 89,
+      "topic": "social fairness",
+      "sentence": "The more attention we devote to social fairness, the better prepared we become for the future.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0090",
+      "day": 90,
+      "topic": "social fairness",
+      "sentence": "Far from being an abstract ideal, social fairness is reflected in the choices we make every day.",
+      "translation": "只有重视social fairness，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to social fairness.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0091",
+      "day": 91,
+      "topic": "independent thinking",
+      "sentence": "It is high time that we took concerted action to make independent thinking a lasting priority.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0092",
+      "day": 92,
+      "topic": "independent thinking",
+      "sentence": "Only through sustained effort can we transform concern about independent thinking into meaningful progress.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0093",
+      "day": 93,
+      "topic": "independent thinking",
+      "sentence": "There is no denying that independent thinking has become a defining issue of our time.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0094",
+      "day": 94,
+      "topic": "independent thinking",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of independent thinking.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0095",
+      "day": 95,
+      "topic": "independent thinking",
+      "sentence": "A society that values independent thinking is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0096",
+      "day": 96,
+      "topic": "independent thinking",
+      "sentence": "It is through the balanced pursuit of independent thinking that individuals and communities can grow together.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0097",
+      "day": 97,
+      "topic": "independent thinking",
+      "sentence": "The importance of independent thinking lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0098",
+      "day": 98,
+      "topic": "independent thinking",
+      "sentence": "If we are to make genuine progress in independent thinking, we must be willing to rethink familiar habits.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0099",
+      "day": 99,
+      "topic": "independent thinking",
+      "sentence": "The more attention we devote to independent thinking, the better prepared we become for the future.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0100",
+      "day": 100,
+      "topic": "independent thinking",
+      "sentence": "Far from being an abstract ideal, independent thinking is reflected in the choices we make every day.",
+      "translation": "只有重视independent thinking，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to independent thinking.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0101",
+      "day": 101,
+      "topic": "reading habits",
+      "sentence": "It is high time that we took concerted action to make reading habits a lasting priority.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0102",
+      "day": 102,
+      "topic": "reading habits",
+      "sentence": "Only through sustained effort can we transform concern about reading habits into meaningful progress.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0103",
+      "day": 103,
+      "topic": "reading habits",
+      "sentence": "There is no denying that reading habits has become a defining issue of our time.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0104",
+      "day": 104,
+      "topic": "reading habits",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of reading habits.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0105",
+      "day": 105,
+      "topic": "reading habits",
+      "sentence": "A society that values reading habits is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0106",
+      "day": 106,
+      "topic": "reading habits",
+      "sentence": "It is through the balanced pursuit of reading habits that individuals and communities can grow together.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0107",
+      "day": 107,
+      "topic": "reading habits",
+      "sentence": "The importance of reading habits lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0108",
+      "day": 108,
+      "topic": "reading habits",
+      "sentence": "If we are to make genuine progress in reading habits, we must be willing to rethink familiar habits.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0109",
+      "day": 109,
+      "topic": "reading habits",
+      "sentence": "The more attention we devote to reading habits, the better prepared we become for the future.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0110",
+      "day": 110,
+      "topic": "reading habits",
+      "sentence": "Far from being an abstract ideal, reading habits is reflected in the choices we make every day.",
+      "translation": "只有重视reading habits，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to reading habits.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0111",
+      "day": 111,
+      "topic": "green lifestyles",
+      "sentence": "It is high time that we took concerted action to make green lifestyles a lasting priority.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0112",
+      "day": 112,
+      "topic": "green lifestyles",
+      "sentence": "Only through sustained effort can we transform concern about green lifestyles into meaningful progress.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0113",
+      "day": 113,
+      "topic": "green lifestyles",
+      "sentence": "There is no denying that green lifestyles has become a defining issue of our time.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0114",
+      "day": 114,
+      "topic": "green lifestyles",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of green lifestyles.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0115",
+      "day": 115,
+      "topic": "green lifestyles",
+      "sentence": "A society that values green lifestyles is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0116",
+      "day": 116,
+      "topic": "green lifestyles",
+      "sentence": "It is through the balanced pursuit of green lifestyles that individuals and communities can grow together.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0117",
+      "day": 117,
+      "topic": "green lifestyles",
+      "sentence": "The importance of green lifestyles lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0118",
+      "day": 118,
+      "topic": "green lifestyles",
+      "sentence": "If we are to make genuine progress in green lifestyles, we must be willing to rethink familiar habits.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0119",
+      "day": 119,
+      "topic": "green lifestyles",
+      "sentence": "The more attention we devote to green lifestyles, the better prepared we become for the future.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0120",
+      "day": 120,
+      "topic": "green lifestyles",
+      "sentence": "Far from being an abstract ideal, green lifestyles is reflected in the choices we make every day.",
+      "translation": "只有重视green lifestyles，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to green lifestyles.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0121",
+      "day": 121,
+      "topic": "digital literacy",
+      "sentence": "It is high time that we took concerted action to make digital literacy a lasting priority.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0122",
+      "day": 122,
+      "topic": "digital literacy",
+      "sentence": "Only through sustained effort can we transform concern about digital literacy into meaningful progress.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0123",
+      "day": 123,
+      "topic": "digital literacy",
+      "sentence": "There is no denying that digital literacy has become a defining issue of our time.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0124",
+      "day": 124,
+      "topic": "digital literacy",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of digital literacy.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0125",
+      "day": 125,
+      "topic": "digital literacy",
+      "sentence": "A society that values digital literacy is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0126",
+      "day": 126,
+      "topic": "digital literacy",
+      "sentence": "It is through the balanced pursuit of digital literacy that individuals and communities can grow together.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0127",
+      "day": 127,
+      "topic": "digital literacy",
+      "sentence": "The importance of digital literacy lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0128",
+      "day": 128,
+      "topic": "digital literacy",
+      "sentence": "If we are to make genuine progress in digital literacy, we must be willing to rethink familiar habits.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0129",
+      "day": 129,
+      "topic": "digital literacy",
+      "sentence": "The more attention we devote to digital literacy, the better prepared we become for the future.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0130",
+      "day": 130,
+      "topic": "digital literacy",
+      "sentence": "Far from being an abstract ideal, digital literacy is reflected in the choices we make every day.",
+      "translation": "只有重视digital literacy，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to digital literacy.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0131",
+      "day": 131,
+      "topic": "global cooperation",
+      "sentence": "It is high time that we took concerted action to make global cooperation a lasting priority.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0132",
+      "day": 132,
+      "topic": "global cooperation",
+      "sentence": "Only through sustained effort can we transform concern about global cooperation into meaningful progress.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0133",
+      "day": 133,
+      "topic": "global cooperation",
+      "sentence": "There is no denying that global cooperation has become a defining issue of our time.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0134",
+      "day": 134,
+      "topic": "global cooperation",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of global cooperation.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0135",
+      "day": 135,
+      "topic": "global cooperation",
+      "sentence": "A society that values global cooperation is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0136",
+      "day": 136,
+      "topic": "global cooperation",
+      "sentence": "It is through the balanced pursuit of global cooperation that individuals and communities can grow together.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0137",
+      "day": 137,
+      "topic": "global cooperation",
+      "sentence": "The importance of global cooperation lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0138",
+      "day": 138,
+      "topic": "global cooperation",
+      "sentence": "If we are to make genuine progress in global cooperation, we must be willing to rethink familiar habits.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0139",
+      "day": 139,
+      "topic": "global cooperation",
+      "sentence": "The more attention we devote to global cooperation, the better prepared we become for the future.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0140",
+      "day": 140,
+      "topic": "global cooperation",
+      "sentence": "Far from being an abstract ideal, global cooperation is reflected in the choices we make every day.",
+      "translation": "只有重视global cooperation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to global cooperation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0141",
+      "day": 141,
+      "topic": "young people’s growth",
+      "sentence": "It is high time that we took concerted action to make young people’s growth a lasting priority.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0142",
+      "day": 142,
+      "topic": "young people’s growth",
+      "sentence": "Only through sustained effort can we transform concern about young people’s growth into meaningful progress.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0143",
+      "day": 143,
+      "topic": "young people’s growth",
+      "sentence": "There is no denying that young people’s growth has become a defining issue of our time.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0144",
+      "day": 144,
+      "topic": "young people’s growth",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of young people’s growth.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0145",
+      "day": 145,
+      "topic": "young people’s growth",
+      "sentence": "A society that values young people’s growth is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0146",
+      "day": 146,
+      "topic": "young people’s growth",
+      "sentence": "It is through the balanced pursuit of young people’s growth that individuals and communities can grow together.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0147",
+      "day": 147,
+      "topic": "young people’s growth",
+      "sentence": "The importance of young people’s growth lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0148",
+      "day": 148,
+      "topic": "young people’s growth",
+      "sentence": "If we are to make genuine progress in young people’s growth, we must be willing to rethink familiar habits.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0149",
+      "day": 149,
+      "topic": "young people’s growth",
+      "sentence": "The more attention we devote to young people’s growth, the better prepared we become for the future.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0150",
+      "day": 150,
+      "topic": "young people’s growth",
+      "sentence": "Far from being an abstract ideal, young people’s growth is reflected in the choices we make every day.",
+      "translation": "只有重视young people’s growth，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to young people’s growth.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0151",
+      "day": 151,
+      "topic": "family responsibility",
+      "sentence": "It is high time that we took concerted action to make family responsibility a lasting priority.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0152",
+      "day": 152,
+      "topic": "family responsibility",
+      "sentence": "Only through sustained effort can we transform concern about family responsibility into meaningful progress.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0153",
+      "day": 153,
+      "topic": "family responsibility",
+      "sentence": "There is no denying that family responsibility has become a defining issue of our time.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0154",
+      "day": 154,
+      "topic": "family responsibility",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of family responsibility.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0155",
+      "day": 155,
+      "topic": "family responsibility",
+      "sentence": "A society that values family responsibility is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0156",
+      "day": 156,
+      "topic": "family responsibility",
+      "sentence": "It is through the balanced pursuit of family responsibility that individuals and communities can grow together.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0157",
+      "day": 157,
+      "topic": "family responsibility",
+      "sentence": "The importance of family responsibility lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0158",
+      "day": 158,
+      "topic": "family responsibility",
+      "sentence": "If we are to make genuine progress in family responsibility, we must be willing to rethink familiar habits.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0159",
+      "day": 159,
+      "topic": "family responsibility",
+      "sentence": "The more attention we devote to family responsibility, the better prepared we become for the future.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0160",
+      "day": 160,
+      "topic": "family responsibility",
+      "sentence": "Far from being an abstract ideal, family responsibility is reflected in the choices we make every day.",
+      "translation": "只有重视family responsibility，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to family responsibility.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0161",
+      "day": 161,
+      "topic": "work-life balance",
+      "sentence": "It is high time that we took concerted action to make work-life balance a lasting priority.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0162",
+      "day": 162,
+      "topic": "work-life balance",
+      "sentence": "Only through sustained effort can we transform concern about work-life balance into meaningful progress.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0163",
+      "day": 163,
+      "topic": "work-life balance",
+      "sentence": "There is no denying that work-life balance has become a defining issue of our time.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0164",
+      "day": 164,
+      "topic": "work-life balance",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of work-life balance.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0165",
+      "day": 165,
+      "topic": "work-life balance",
+      "sentence": "A society that values work-life balance is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0166",
+      "day": 166,
+      "topic": "work-life balance",
+      "sentence": "It is through the balanced pursuit of work-life balance that individuals and communities can grow together.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0167",
+      "day": 167,
+      "topic": "work-life balance",
+      "sentence": "The importance of work-life balance lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0168",
+      "day": 168,
+      "topic": "work-life balance",
+      "sentence": "If we are to make genuine progress in work-life balance, we must be willing to rethink familiar habits.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0169",
+      "day": 169,
+      "topic": "work-life balance",
+      "sentence": "The more attention we devote to work-life balance, the better prepared we become for the future.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0170",
+      "day": 170,
+      "topic": "work-life balance",
+      "sentence": "Far from being an abstract ideal, work-life balance is reflected in the choices we make every day.",
+      "translation": "只有重视work-life balance，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to work-life balance.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0171",
+      "day": 171,
+      "topic": "public participation",
+      "sentence": "It is high time that we took concerted action to make public participation a lasting priority.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0172",
+      "day": 172,
+      "topic": "public participation",
+      "sentence": "Only through sustained effort can we transform concern about public participation into meaningful progress.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0173",
+      "day": 173,
+      "topic": "public participation",
+      "sentence": "There is no denying that public participation has become a defining issue of our time.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0174",
+      "day": 174,
+      "topic": "public participation",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of public participation.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0175",
+      "day": 175,
+      "topic": "public participation",
+      "sentence": "A society that values public participation is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0176",
+      "day": 176,
+      "topic": "public participation",
+      "sentence": "It is through the balanced pursuit of public participation that individuals and communities can grow together.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0177",
+      "day": 177,
+      "topic": "public participation",
+      "sentence": "The importance of public participation lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0178",
+      "day": 178,
+      "topic": "public participation",
+      "sentence": "If we are to make genuine progress in public participation, we must be willing to rethink familiar habits.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0179",
+      "day": 179,
+      "topic": "public participation",
+      "sentence": "The more attention we devote to public participation, the better prepared we become for the future.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0180",
+      "day": 180,
+      "topic": "public participation",
+      "sentence": "Far from being an abstract ideal, public participation is reflected in the choices we make every day.",
+      "translation": "只有重视public participation，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to public participation.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0181",
+      "day": 181,
+      "topic": "lifelong learning",
+      "sentence": "It is high time that we took concerted action to make lifelong learning a lasting priority.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0182",
+      "day": 182,
+      "topic": "lifelong learning",
+      "sentence": "Only through sustained effort can we transform concern about lifelong learning into meaningful progress.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0183",
+      "day": 183,
+      "topic": "lifelong learning",
+      "sentence": "There is no denying that lifelong learning has become a defining issue of our time.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0184",
+      "day": 184,
+      "topic": "lifelong learning",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of lifelong learning.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0185",
+      "day": 185,
+      "topic": "lifelong learning",
+      "sentence": "A society that values lifelong learning is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0186",
+      "day": 186,
+      "topic": "lifelong learning",
+      "sentence": "It is through the balanced pursuit of lifelong learning that individuals and communities can grow together.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0187",
+      "day": 187,
+      "topic": "lifelong learning",
+      "sentence": "The importance of lifelong learning lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0188",
+      "day": 188,
+      "topic": "lifelong learning",
+      "sentence": "If we are to make genuine progress in lifelong learning, we must be willing to rethink familiar habits.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0189",
+      "day": 189,
+      "topic": "lifelong learning",
+      "sentence": "The more attention we devote to lifelong learning, the better prepared we become for the future.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0190",
+      "day": 190,
+      "topic": "lifelong learning",
+      "sentence": "Far from being an abstract ideal, lifelong learning is reflected in the choices we make every day.",
+      "translation": "只有重视lifelong learning，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to lifelong learning.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0191",
+      "day": 191,
+      "topic": "creative education",
+      "sentence": "It is high time that we took concerted action to make creative education a lasting priority.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is high time that + 过去式",
+      "usage": "建议类主题",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0192",
+      "day": 192,
+      "topic": "creative education",
+      "sentence": "Only through sustained effort can we transform concern about creative education into meaningful progress.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Only + 状语置句首引起倒装",
+      "usage": "行动与建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0193",
+      "day": 193,
+      "topic": "creative education",
+      "sentence": "There is no denying that creative education has become a defining issue of our time.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "There is no denying that...",
+      "usage": "现象描述",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0194",
+      "day": 194,
+      "topic": "creative education",
+      "sentence": "What matters most is not whether we face difficulties, but how we respond to them in the pursuit of creative education.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "What matters most is...",
+      "usage": "价值判断",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0195",
+      "day": 195,
+      "topic": "creative education",
+      "sentence": "A society that values creative education is more likely to build trust, resilience, and shared prosperity.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "that 定语从句",
+      "usage": "社会价值",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0196",
+      "day": 196,
+      "topic": "creative education",
+      "sentence": "It is through the balanced pursuit of creative education that individuals and communities can grow together.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "It is...that...强调句",
+      "usage": "方式论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0197",
+      "day": 197,
+      "topic": "creative education",
+      "sentence": "The importance of creative education lies in its power to connect individual choices with the common good.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "lie in + doing",
+      "usage": "原因分析",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0198",
+      "day": 198,
+      "topic": "creative education",
+      "sentence": "If we are to make genuine progress in creative education, we must be willing to rethink familiar habits.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "If...are to...",
+      "usage": "条件建议",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0199",
+      "day": 199,
+      "topic": "creative education",
+      "sentence": "The more attention we devote to creative education, the better prepared we become for the future.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "The more..., the better...",
+      "usage": "比较论证",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    },
+    {
+      "id": "writing-0200",
+      "day": 200,
+      "topic": "creative education",
+      "sentence": "Far from being an abstract ideal, creative education is reflected in the choices we make every day.",
+      "translation": "只有重视creative education，我们才能把良好愿望转化为实际改变。",
+      "pattern": "Far from doing",
+      "usage": "定义与解释",
+      "replacements": [
+        "sustained effort",
+        "meaningful progress",
+        "shared prosperity"
+      ],
+      "imitation": "The same principle can be applied to creative education.",
+      "commonMistake": "注意保持句式平行，避免逐字翻译。"
+    }
+  ]
+}

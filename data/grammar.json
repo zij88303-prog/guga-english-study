@@ -1,0 +1,677 @@
+{
+  "count": 24,
+  "modules": [
+    {
+      "id": "grammar-01",
+      "title": "句子成分",
+      "purpose": "识别主语、谓语、宾语、表语、定语、状语和补语。",
+      "rule": "先找限定谓语，再向两侧扩展成分。",
+      "examples": [
+        {
+          "sentence": "The evidence suggests that habits matter.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "suggests 是主句谓语，that 从句作宾语。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The evidence suggests that habits matter.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "suggests 是主句谓语，that 从句作宾语。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-02",
+      "title": "五大基本句型",
+      "purpose": "掌握 SV、SVC、SVO、SVOO、SVOC，是长句拆解的起点。",
+      "rule": "先删去修饰成分，只保留主干。",
+      "examples": [
+        {
+          "sentence": "The policy gives students more choices.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "SVOO：policy 是主语，gives 是谓语，students 和 choices 是双宾语。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The policy gives students more choices.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "SVOO：policy 是主语，gives 是谓语，students 和 choices 是双宾语。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-03",
+      "title": "时态",
+      "purpose": "根据时间和完成关系判断动作发生的阶段。",
+      "rule": "一般、进行、完成、完成进行四类时态。",
+      "examples": [
+        {
+          "sentence": "Researchers have collected enough evidence.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "have collected 表示从过去开始并与现在相关。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：Researchers have collected enough evidence.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "have collected 表示从过去开始并与现在相关。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-04",
+      "title": "被动语态",
+      "purpose": "强调动作承受者而非执行者。",
+      "rule": "be + 过去分词；注意时态变化。",
+      "examples": [
+        {
+          "sentence": "The problem is widely discussed.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "problem 是承受者，is discussed 为一般现在时被动。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The problem is widely discussed.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "problem 是承受者，is discussed 为一般现在时被动。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-05",
+      "title": "非谓语动词",
+      "purpose": "用 to do、doing、done 压缩从句。",
+      "rule": "主动进行用 doing，被动完成用 done，目的将来用 to do。",
+      "examples": [
+        {
+          "sentence": "Designed carefully, the plan can work.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "Designed carefully 是过去分词短语，逻辑主语是 plan。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：Designed carefully, the plan can work.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "Designed carefully 是过去分词短语，逻辑主语是 plan。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-06",
+      "title": "名词性从句",
+      "purpose": "从句整体充当主语、宾语、表语或同位语。",
+      "rule": "先判断从句在主句中充当什么成分。",
+      "examples": [
+        {
+          "sentence": "What matters is how we act.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "What matters 是主语从句，how we act 是表语从句。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：What matters is how we act.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "What matters 是主语从句，how we act 是表语从句。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-07",
+      "title": "定语从句",
+      "purpose": "定语从句修饰名词或代词，补充限定信息。",
+      "rule": "先找先行词，再判断关系词在从句中的成分。",
+      "examples": [
+        {
+          "sentence": "The habits that shape us deserve attention.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "that 指代 habits，在从句中作主语。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The habits that shape us deserve attention.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "that 指代 habits，在从句中作主语。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-08",
+      "title": "状语从句",
+      "purpose": "表达时间、原因、条件、让步、目的和结果。",
+      "rule": "连接词决定逻辑关系，主句和从句不能混淆。",
+      "examples": [
+        {
+          "sentence": "Although it is difficult, progress is possible.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "Although 引导让步状语从句。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：Although it is difficult, progress is possible.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "Although 引导让步状语从句。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-09",
+      "title": "倒装",
+      "purpose": "将助动词或系动词置于主语前，突出限制或否定信息。",
+      "rule": "Only、Not until、Never 置句首时常发生部分倒装。",
+      "examples": [
+        {
+          "sentence": "Only then can we respond effectively.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "Only then 后 can 提到主语 we 前。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：Only then can we respond effectively.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "Only then 后 can 提到主语 we 前。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-10",
+      "title": "强调句",
+      "purpose": "突出句子中的时间、地点、人物或原因。",
+      "rule": "It is/was + 被强调部分 + that/who...",
+      "examples": [
+        {
+          "sentence": "It is evidence that makes the argument convincing.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "强调 evidence，去掉 It is...that 后句子仍完整。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：It is evidence that makes the argument convincing.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "强调 evidence，去掉 It is...that 后句子仍完整。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-11",
+      "title": "虚拟语气",
+      "purpose": "表达假设、愿望、建议或与事实相反。",
+      "rule": "建议类 that 从句用动词原形；与事实相反时使用过去式或过去完成时。",
+      "examples": [
+        {
+          "sentence": "It is essential that every student be prepared.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "essential that 后 be 用原形。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：It is essential that every student be prepared.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "essential that 后 be 用原形。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-12",
+      "title": "比较结构",
+      "purpose": "表达程度变化、对比和选择。",
+      "rule": "the more..., the more...；rather than；more...than...",
+      "examples": [
+        {
+          "sentence": "The more we read, the more clearly we think.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "两个比较级分句形成递进关系。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The more we read, the more clearly we think.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "两个比较级分句形成递进关系。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-13",
+      "title": "平行结构",
+      "purpose": "让并列成分保持词性和结构一致。",
+      "rule": "and/or/but 前后尽量保持同构。",
+      "examples": [
+        {
+          "sentence": "The plan is practical, affordable, and sustainable.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "三个形容词并列作表语。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The plan is practical, affordable, and sustainable.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "三个形容词并列作表语。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-14",
+      "title": "省略结构",
+      "purpose": "避免重复，将可恢复成分省略。",
+      "rule": "比较、状语从句和并列结构中最常见。",
+      "examples": [
+        {
+          "sentence": "When necessary, the rules can be revised.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "When necessary = When it is necessary。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：When necessary, the rules can be revised.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "When necessary = When it is necessary。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-15",
+      "title": "独立主格",
+      "purpose": "用名词或代词加非谓语形成独立结构。",
+      "rule": "名词 + doing/done/to do，逻辑主语独立。",
+      "examples": [
+        {
+          "sentence": "The task completed, the team moved on.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "The task completed 表示任务完成后。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The task completed, the team moved on.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "The task completed 表示任务完成后。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-16",
+      "title": "插入语",
+      "purpose": "补充说话人的态度、评价或说明。",
+      "rule": "阅读时先括起来，不影响主干。",
+      "examples": [
+        {
+          "sentence": "The plan, in fact, is highly practical.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "in fact 是插入语。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The plan, in fact, is highly practical.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "in fact 是插入语。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-17",
+      "title": "同位语",
+      "purpose": "用名词、短语或从句解释前面的抽象名词。",
+      "rule": "抽象名词 + that 从句常见于阅读。",
+      "examples": [
+        {
+          "sentence": "The belief that technology solves everything is risky.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "that 从句解释 belief 的具体内容。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The belief that technology solves everything is risky.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "that 从句解释 belief 的具体内容。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-18",
+      "title": "逻辑连接词",
+      "purpose": "识别转折、因果、递进、让步和对比。",
+      "rule": "先判逻辑，再决定中文翻译顺序。",
+      "examples": [
+        {
+          "sentence": "However, the result was different.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "However 表示转折，不能和 however much 混淆。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：However, the result was different.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "However 表示转折，不能和 however much 混淆。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-19",
+      "title": "长难句拆解",
+      "purpose": "用找谓语、圈连接词、切修饰、还原主干处理复杂句。",
+      "rule": "四步法：主干、从句、非谓语、逻辑。",
+      "examples": [
+        {
+          "sentence": "The issue that we discussed yesterday remains unresolved.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "主干是 The issue remains unresolved，定语从句修饰 issue。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The issue that we discussed yesterday remains unresolved.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "主干是 The issue remains unresolved，定语从句修饰 issue。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-20",
+      "title": "翻译方法",
+      "purpose": "先结构后词义，先主干后修饰，补足中文逻辑。",
+      "rule": "不要逐词翻译；注意被动、名词化和长定语。",
+      "examples": [
+        {
+          "sentence": "The policy is designed to improve access.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "被动可译为“该政策旨在改善获取机会”。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The policy is designed to improve access.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "被动可译为“该政策旨在改善获取机会”。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-21",
+      "title": "阅读定位",
+      "purpose": "利用主题句、转折句和指代关系定位作者态度。",
+      "rule": "but、however、indeed 等词常改变信息重点。",
+      "examples": [
+        {
+          "sentence": "The proposal seems attractive; however, risks remain.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "however 后通常是作者真正关注的限制。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The proposal seems attractive; however, risks remain.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "however 后通常是作者真正关注的限制。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-22",
+      "title": "写作句式",
+      "purpose": "用让步、倒装、强调和虚拟结构提升表达层次。",
+      "rule": "每段保留一至两个准确的复杂结构。",
+      "examples": [
+        {
+          "sentence": "It is high time that we took action.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "high time 后使用过去式表达迫切建议。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：It is high time that we took action.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "high time 后使用过去式表达迫切建议。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-23",
+      "title": "常见错误",
+      "purpose": "避免主谓不一致、时态混乱、介词误用和中式搭配。",
+      "rule": "写完后检查谓语、代词、冠词和搭配。",
+      "examples": [
+        {
+          "sentence": "The number of students is increasing.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "the number of 作主语时谓语用单数。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：The number of students is increasing.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "the number of 作主语时谓语用单数。"
+        }
+      ]
+    },
+    {
+      "id": "grammar-24",
+      "title": "复习方法",
+      "purpose": "把语法规则放回长难句和作文中重复使用。",
+      "rule": "每学一个结构，完成识别、翻译、仿写三步。",
+      "examples": [
+        {
+          "sentence": "Although difficult, the method is useful.",
+          "translation": "这是该语法结构的考研风格示例。",
+          "analysis": "同一结构在阅读和写作中迁移使用。"
+        }
+      ],
+      "commonMistakes": [
+        "只看单词不看结构",
+        "忽略连接词的逻辑功能"
+      ],
+      "examTips": [
+        "先找主句谓语",
+        "再处理从句与非谓语"
+      ],
+      "exercises": [
+        {
+          "question": "请分析：Although difficult, the method is useful.",
+          "answer": "先找主干，再标出修饰成分。",
+          "explanation": "同一结构在阅读和写作中迁移使用。"
+        }
+      ]
+    }
+  ]
+}

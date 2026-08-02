@@ -1,0 +1,23 @@
+{
+  "name": "guga-english",
+  "version": "1.0.0",
+  "description": "咕嘎英语 · 考研英语学习工具",
+  "main": "electron/main.cjs",
+  "productName": "咕嘎英语",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis portable"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.guga.english",
+    "productName": "咕嘎英语",
+    "artifactName": "咕嘎英语-${version}.${ext}",
+    "files": ["index.html", "styles.css", "data-bundle.js", "app.js", "manifest.webmanifest", "service-worker.js", "assets/**/*", "data/**/*", "electron/**/*"],
+    "win": { "target": ["nsis", "portable"], "icon": "assets/guga-icon.ico" },
+    "nsis": { "shortcutName": "咕嘎英语", "createDesktopShortcut": true, "createStartMenuShortcut": true }
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>咕嘎英语 · 考研英语学习工具</title>
+    <meta name="description" content="面向考研英语的每日词汇、语法、长难句与作文训练工作台" />
+    <meta name="theme-color" content="#1c6b55" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">咕</span><span>咕嘎英语<span class="brand-dot">.</span></span></div>
+        <p class="sidebar-kicker">ENGLISH · AGENT 01</p>
+        <nav class="nav" aria-label="主导航">
+          <button class="nav-item active" data-view="today"><span>◒</span> 今日计划</button>
+          <button class="nav-item" data-view="words"><span>⌁</span> 词汇库 <small>100</small></button>
+          <button class="nav-item" data-view="sentences"><span>⌘</span> 长难句</button>
+          <button class="nav-item" data-view="grammar"><span>∿</span> 语法模块</button>
+          <button class="nav-item" data-view="writing"><span>✦</span> 作文表达</button>
+        </nav>
+        <div class="sticker-peek"><img src="assets/stickers/sticker-06.png" alt="咕嘎英语企鹅表情贴图" /></div>
+        <div class="sidebar-bottom">
+          <div class="streak-card"><div class="streak-icon">♨</div><div><strong>连续 7 天</strong><span>保持这个节奏</span></div></div>
+          <button class="settings-btn" aria-label="设置">⚙ <span>学习设置</span></button>
+        </div>
+      </aside>
+      <main class="main-content">
+        <header class="topbar"><div><p class="eyebrow">SATURDAY · AUG 02, 2026</p><h1>早上好，准备开始今天的积累吗？</h1></div><div class="top-actions"><span class="level-pill">考研英语二 · 强化期</span><button class="avatar">L</button></div></header>
+        <div id="view-container"></div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="data-bundle.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
